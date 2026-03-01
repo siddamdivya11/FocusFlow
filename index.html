@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>FocusFlow Pro Max</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- LOGIN -->
+  <div id="loginContainer" class="container">
+    <h2>FocusFlow Pro</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- APP -->
+  <div id="appContainer" class="container hidden">
+
+    <h2>Welcome, <span id="displayUser"></span> 👋</h2>
+
+    <!-- MODE SWITCH -->
+    <div class="mode-switch">
+      <button onclick="setFocus()">Focus 25m</button>
+      <button onclick="setBreak()">Break 5m</button>
+    </div>
+
+    <!-- TIMER -->
+    <h1 id="timer">25:00</h1>
+
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <div class="timer-buttons">
+      <button onclick="startTimer()">Start</button>
+      <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <!-- TASKS -->
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button class="dark-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+  </div>
+
+  <audio id="alarmSound">
+    <source src="https://www.zedge.net/notification-sounds/057cb972-8550-4df8-93d6-3efbc0ec5b42" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
